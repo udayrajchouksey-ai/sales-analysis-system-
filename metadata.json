@@ -1,0 +1,8 @@
+{
+  "name": "MP Sales Matrix — C++ 2D Array Sales Analysis System",
+  "description": "Interactive corporate analytics dashboard and C++ 2D array (sales[4][12]) visualization system for Madhya Pradesh branch sales across Bhopal, Indore, Gwalior, and Jabalpur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
